@@ -1,0 +1,34 @@
+---
+title: Vanadi
+description: Odoo-shaped accounting and Kenya eTIMS for Laravel / Filament.
+template: splash
+hero:
+  tagline: account → l10n-ke → etims — invoices as moves, soft-fail OSCU, Filament-ready.
+  actions:
+    - text: Install
+      link: /docs/guides/installation/
+      icon: right-arrow
+    - text: TIS boundary
+      link: /docs/reference/certification/
+      icon: document
+      variant: minimal
+---
+
+import { Card, CardGrid } from '@astrojs/starlight/components';
+
+## Packages
+
+<CardGrid stagger>
+	<Card title="vanadiphp/account" icon="document">
+		Journals, taxes, partners, products, and `account.move` invoices — post, pay, reverse.
+	</Card>
+	<Card title="vanadiphp/l10n-ke" icon="puzzle">
+		Kenya CoA, VAT A–E, PIN/branch fields, HQ branch `00`.
+	</Card>
+	<Card title="vanadiphp/etims" icon="rocket">
+		OSCU outbox, catalogue gate, purchases, VSCU driver stub — soft-fail fiscalization.
+	</Card>
+	<Card title="Filament UX" icon="seti:html">
+		filament-grid lists, Notebook forms, setup wizard, and accounting health widget.
+	</Card>
+</CardGrid>
